@@ -3,6 +3,7 @@ package com.joy.lightnotes
 import android.app.Activity
 import android.content.Intent
 import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
 import android.os.Bundle
 import android.text.Editable
 import android.text.TextUtils
@@ -61,7 +62,7 @@ class NotesActivity : Activity() {
         empty.gravity = Gravity.CENTER
         list = ListView(this)
         list.divider = null
-        list.selector = null
+        list.selector = ColorDrawable(Color.TRANSPARENT)
         list.clipToPadding = false
         list.setPadding(0, dp(12), 0, dp(90))
         list.adapter = adapter
